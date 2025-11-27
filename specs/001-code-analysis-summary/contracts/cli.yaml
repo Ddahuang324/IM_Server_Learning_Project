@@ -1,0 +1,22 @@
+# CLI Contract for Code Analyzer
+
+name: analyze
+description: Analyzes a C++ and C# codebase and generates Markdown reports.
+
+options:
+  - name: --server-path
+    description: Path to the server-side source code directory (C++).
+    required: true
+    type: string
+  - name: --client-path
+    description: Path to the client-side source code directory (C#).
+    required: true
+    type: string
+  - name: --output-dir
+    description: Directory to save the generated Markdown reports.
+    required: true
+    type: string
+  - name: --verbose
+    description: Enable verbose logging.
+    required: false
+    type: boolean
